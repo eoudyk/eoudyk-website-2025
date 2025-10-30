@@ -56,11 +56,11 @@ export function ContactSection() {
         <div className="mt-12 text-center">
           <p className="text-emerald-100 mb-4">Or connect with me on:</p>
           <div className="flex justify-center gap-6">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" 
+            <a href="https://github.com/eoudyk" target="_blank" rel="noopener noreferrer" 
                className="text-white hover:text-emerald-200 transition-colors text-lg font-medium">
               GitHub
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://linkedin.com/in/emilyoudyk" target="_blank" rel="noopener noreferrer"
                className="text-white hover:text-emerald-200 transition-colors text-lg font-medium">
               LinkedIn
             </a>
