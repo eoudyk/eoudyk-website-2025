@@ -19,9 +19,6 @@ export function NavBar() {
             <a href="#interests" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
               Interests
             </a>
-            <a href="#contact" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
-              Contact
-            </a>
             <a href="mailto:eoudyk@gmail.com" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
               Hire me!
             </a>
