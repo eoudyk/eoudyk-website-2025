@@ -1,22 +1,27 @@
+import templateScreenshot from '../assets/template-screenshot.webp'
+import planHabourScreenshot from '../assets/planharbour-screenshot.webp'
+import reactNativeScreenshot from '../assets/react.svg'
+
 export function ProjectsSection() {
   const projects = [
     {
-      title: "Project One",
-      description: "A full-stack web application built with React and Node.js, featuring real-time collaboration and user authentication.",
-      tech: ["React", "Node.js", "MongoDB", "Socket.io"],
-      link: "#"
+        title: "Better Sudoku (Coming Soon)",
+        description: "A geniunely free sudoku app (sans ads) with a focus on accessibility and user experience.",
+        tech: ["React-Native", "Expo", "XCode"],
+        image: reactNativeScreenshot,
+      },
+    {
+      title: "Email templates tracker",
+      description: `A super lightweight, web-based, template previewer with Git version control for Mandrill, Ory, Auth0 or other HTML email templates. Perfect for teams on a budget where Mandrill's "everyone is an admin" model makes it hard to track changes with a better search (not just scanning template-slug titles!).`,
+      tech: ["Javascript", "HTML", "CSS", "Git"],
+      link: "https://github.com/eoudyk/mandrill-previewer",
+      image: templateScreenshot,
     },
     {
-      title: "Project Two",
-      description: "An e-commerce platform with advanced search functionality, payment integration, and inventory management.",
-      tech: ["TypeScript", "Next.js", "PostgreSQL", "Stripe"],
-      link: "#"
-    },
-    {
-      title: "Project Three",
-      description: "A mobile-responsive dashboard for data visualization with interactive charts and real-time updates.",
-      tech: ["React", "D3.js", "Firebase", "Tailwind"],
-      link: "#"
+      title: "PlanHarbour",
+      description: "A full stack application that was put together in under 2 weeks (while sick with COVID) pre-Cursor. Fancy ChatGPT wrapper for planning emergency teaching lessons.",
+      tech: ["Vite", "mySQL", "Sass", "Express", "Node.js", "ChatGPT API", "knex.js"],
+      image: planHabourScreenshot,
     }
   ]
 
@@ -30,7 +35,7 @@ export function ProjectsSection() {
           {projects.map((project, index) => (
             <div key={index} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300">
               <div className="h-48 bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center">
-                <span className="text-6xl">🚀</span>
+                <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">{project.title}</h3>
@@ -42,9 +47,11 @@ export function ProjectsSection() {
                     </span>
                   ))}
                 </div>
-                <a href={project.link} className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center">
-                  View Project →
-                </a>
+                {project.link && (
+                  <a href={project.link} className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center">
+                    View Project →
+                  </a>
+                )}
               </div>
             </div>
           ))}
