@@ -1,5 +1,3 @@
-
-import './App.css'
 import { NavBar } from './components/NavBar'
 import { HeroSection } from './sections/HeroSection'
 import { AboutSection } from './sections/AboutSection'
@@ -10,15 +8,24 @@ import { ContactSection } from './sections/ContactSection'
 
 function App() {
   return (
-    <>
+    <div className="min-h-screen">
       <NavBar />
-      <HeroSection />
-      <AboutSection />
-      <ProjectsSection />
-      <SkillsSection />
-      <UpcomingInterestsSection />
-      <ContactSection />
-    </>
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <ProjectsSection />
+        <SkillsSection />
+        <UpcomingInterestsSection />
+        <ContactSection />
+      </main>
+      <footer className="bg-gray-900 text-white py-8">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <p className="text-gray-400">
+            © {new Date().getFullYear()} Emily Oudyk. Built with React & Tailwind CSS.
+          </p>
+        </div>
+      </footer>
+    </div>
   )
 }
 
