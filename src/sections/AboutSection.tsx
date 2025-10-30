@@ -1,3 +1,5 @@
+import profilePicture from '../assets/IMG_1487.webp'
+
 export function AboutSection() {
   return (
     <section id="about" className="py-20 bg-white">
@@ -28,10 +30,7 @@ export function AboutSection() {
             </div>
           </div>
           <div className="bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl p-8 h-96 flex items-center justify-center">
-            <div className="text-center">
-              <div className="text-6xl mb-4">👩‍💻</div>
-              <p className="text-gray-700 font-medium">Your photo or illustration here</p>
-            </div>
+            <img src={profilePicture} alt="Emily Oudyk profile picture holding dog" className="w-full h-full object-cover rounded-2xl" />
           </div>
         </div>
       </div>
