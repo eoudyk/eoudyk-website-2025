@@ -1,4 +1,20 @@
+import { useRef } from 'react';
+
 export function UpcomingInterestsSection() {
+    const scrollContainerRef = useRef<HTMLDivElement>(null);
+    
+    const scrollLeft = () => {
+        if (scrollContainerRef.current) {
+            scrollContainerRef.current.scrollBy({ left: -320, behavior: 'smooth' });
+        }
+    };
+    
+    const scrollRight = () => {
+        if (scrollContainerRef.current) {
+            scrollContainerRef.current.scrollBy({ left: 320, behavior: 'smooth' });
+        }
+    };
+    
     const interests = [
       {
           title: "Accessibility & AI",
@@ -60,18 +76,42 @@ export function UpcomingInterestsSection() {
       <section id="interests" className="py-20 bg-gray-50">
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 text-center">
-            Current & Upcoming Interests
+            Next Up on the Shelf
           </h2>
           <p className="text-xl text-gray-600 mb-12 text-center max-w-3xl mx-auto">
-            Areas of interest I'm excited to explore and learn more about
+          Topics I'm eager to dive into
           </p>
-          <div className="flex justify-center items-end gap-2 flex-wrap">
-            {interests.map((interest, index) => (
-              <div 
-                key={`${interest.title}-${index}`} 
-                className={`${interest.color} rounded-t-sm w-20 relative group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl overflow-hidden`} 
-                style={{ height: `${interest.height}px` }}
-              >
+          <div className="relative">
+            {/* Scroll buttons - only visible on mobile */}
+            <button
+              onClick={scrollLeft}
+              className="lg:hidden absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white border-2 border-gray-300 rounded-full p-2 shadow-lg hover:bg-gray-50 transition-colors"
+              aria-label="Scroll left"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              onClick={scrollRight}
+              className="lg:hidden absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white border-2 border-gray-300 rounded-full p-2 shadow-lg hover:bg-gray-50 transition-colors"
+              aria-label="Scroll right"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+            
+            <div 
+              ref={scrollContainerRef}
+              className="flex justify-center items-end gap-2 lg:flex-wrap overflow-x-auto scrollbar-hide pb-4"
+            >
+              {interests.map((interest, index) => (
+                <div 
+                  key={`${interest.title}-${index}`} 
+                  className={`${interest.color} rounded-t-sm w-20 flex-shrink-0 relative group transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl overflow-hidden`} 
+                  style={{ height: `${interest.height}px` }}
+                >
                 {/* Decorative bars based on pattern */}
                 {interest.pattern === "top-bottom" && (
                   <>
@@ -112,6 +152,7 @@ export function UpcomingInterestsSection() {
                 </div>
               </div>
             ))}
+            </div>
           </div>
         </div>
       </section>
