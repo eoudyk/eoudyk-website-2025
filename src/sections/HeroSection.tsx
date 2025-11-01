@@ -6,7 +6,7 @@ export function HeroSection() {
           Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600">Emily Oudyk</span>
         </h1>
         <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
-          Full-stack developer passionate about creating beautiful, functional web experiences
+        Product-minded full-stack developer who thrives on ownership and ships with intention
         </p>
         <div className="flex gap-4 justify-center">
           <a 
