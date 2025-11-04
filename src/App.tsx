@@ -1,10 +1,14 @@
 import { NavBar } from './components/NavBar'
 import { HeroSection } from './sections/HeroSection'
-import { AboutSection } from './sections/AboutSection'
-import { ProjectsSection } from './sections/ProjectsSection'
-import { SkillsSection } from './sections/SkillsSection'
-import { UpcomingInterestsSection } from './sections/UpcomingInterestsSection'
-import { Footer } from './components/Footer'
+import { Suspense } from 'react'
+import { lazyNamed } from './utils/lazyLoad'
+
+// Lazy load components
+const AboutSection = lazyNamed('./sections/AboutSection', 'AboutSection')
+const ProjectsSection = lazyNamed('./sections/ProjectsSection', 'ProjectsSection')
+const SkillsSection = lazyNamed('./sections/SkillsSection', 'SkillsSection')
+const UpcomingInterestsSection = lazyNamed('./sections/UpcomingInterestsSection', 'UpcomingInterestsSection')
+const Footer = lazyNamed('./components/Footer', 'Footer')
 
 function App() {
   return (
@@ -12,12 +16,16 @@ function App() {
       <NavBar />
       <main>
         <HeroSection />
-        <AboutSection />
-        <ProjectsSection />
-        <SkillsSection />
-        <UpcomingInterestsSection />
+        <Suspense fallback={<div>Loading...</div>}>
+          <AboutSection />
+          <ProjectsSection />
+          <SkillsSection />
+          <UpcomingInterestsSection />
+        </Suspense>
       </main>
-      <Footer />
+      <Suspense fallback={<div>Loading...</div>}>
+        <Footer />
+      </Suspense>
     </div>
   )
 }

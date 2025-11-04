@@ -35,7 +35,7 @@ export function ProjectsSection() {
           {projects.map((project, index) => (
             <div key={index} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300">
               <div className="h-48 bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center">
-                <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+                <img src={project.image} loading="lazy" alt={project.title} className="w-full h-full object-cover" />
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">{project.title}</h3>

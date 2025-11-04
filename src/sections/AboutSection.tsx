@@ -1,4 +1,4 @@
-import profilePicture from '../assets/IMG_1487.webp'
+import profilePicture from '../assets/profile.webp'
 
 export function AboutSection() {
   return (
@@ -30,7 +30,7 @@ export function AboutSection() {
             </div>
           </div>
           <div className="bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl p-8 h-96 flex items-center justify-center">
-            <img src={profilePicture} alt="Emily Oudyk profile picture holding dog" className="w-full h-full object-cover rounded-2xl" />
+            <img src={profilePicture} loading="lazy" alt="Emily Oudyk profile picture holding dog" className="w-full h-full object-cover rounded-2xl" />
           </div>
         </div>
       </div>
