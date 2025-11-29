@@ -16,7 +16,7 @@ export function HeroSection() {
             View My Work
           </a>
           <a 
-            href="#contact" 
+            href="mailto:eoudyk@gmail.com"
             className="px-8 py-3 bg-white text-emerald-600 border-2 border-emerald-600 rounded-lg font-semibold hover:bg-emerald-50 transition-colors"
           >
             Get In Touch
