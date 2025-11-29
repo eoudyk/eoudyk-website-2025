@@ -1,5 +1,6 @@
 import templateScreenshot from '../assets/template-screenshot.webp'
 import planHabourScreenshot from '../assets/planharbour-screenshot.webp'
+import mindfulWaitScreenshot from '../assets/mindfulwait-screenshot.webp'
 import reactNativeScreenshot from '../assets/react.svg'
 
 export function ProjectsSection() {
@@ -16,6 +17,13 @@ export function ProjectsSection() {
       tech: ["Javascript", "HTML", "CSS", "Git"],
       link: "https://github.com/eoudyk/mandrill-previewer",
       image: templateScreenshot,
+    },
+    {
+      title: "MindfulWait",
+      description: "A patient-focused healthcare waiting room app that reduces anxiety through real-time wait time updates and *integrated* calming tools like box breathing exercises. This app was initially prototyped and sketched in Lovable.dev before being iterated into a frontend-based demo application.",
+      tech: ["React", "TypeScript", "Tailwind CSS"],
+      link: "https://github.com/eoudyk/mindful-wait-hackathon-demo-2025",
+      image: mindfulWaitScreenshot,
     },
     {
       title: "PlanHarbour",
