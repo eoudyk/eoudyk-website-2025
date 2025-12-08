@@ -8,7 +8,7 @@ import { DesktopProjectsCarousel } from '../components/DesktopProjectsCarousel'
 export function ProjectsSection() {
   const projects = [
     {
-      title: "Better Sudoku (Coming Soon)",
+      title: "TrueDoku (Coming Soon)",
       description: "... A geniunely free sudoku app (sans ads) with a focus on accessibility and user experience.",
       tech: ["React-Native", "Expo", "XCode"],
       image: reactNativeScreenshot,

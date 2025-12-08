@@ -29,7 +29,7 @@ export function AboutSection() {
               </a>
             </div>
           </div>
-          <div className="bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl p-8 h-96 flex items-center justify-center">
+          <div className="bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl p-8 h-96 flex items-center justify-center shadow-2xl">
             <img src={profilePicture} loading="lazy" alt="Emily Oudyk profile picture holding dog" className="w-full h-full object-cover rounded-2xl" />
           </div>
         </div>
