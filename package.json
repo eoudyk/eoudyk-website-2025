@@ -1,7 +1,7 @@
 {
   "name": "eoudyk-website-2025",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.4.0",
   "type": "module",
   "scripts": {
     "dev": "bunx --bun vite",
