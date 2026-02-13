@@ -23,7 +23,7 @@ export function ProjectCard({ project, className = '', style }: ProjectCardProps
       style={style}
     >
       <div className="h-48 bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center">
-        <img src={project.image} loading="lazy" alt={project.title} className="w-full h-full object-cover" />
+        <img src={project.image} loading="lazy" alt={project.title} className="w-full h-full object-contain" />
       </div>
       <div className="p-6">
         <h3 className="text-2xl font-bold text-gray-900 mb-3">{project.title}</h3>
@@ -36,7 +36,7 @@ export function ProjectCard({ project, className = '', style }: ProjectCardProps
           ))}
         </div>
         {project.link && (
-          <a href={project.link} className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center">
+          <a href={project.link} target="_blank" className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center">
             View Project →
           </a>
         )}

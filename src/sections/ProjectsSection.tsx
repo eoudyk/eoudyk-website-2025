@@ -2,6 +2,7 @@ import templateScreenshot from '../assets/template-screenshot.webp'
 import planHabourScreenshot from '../assets/planharbour-screenshot.webp'
 import mindfulWaitScreenshot from '../assets/mindfulwait-screenshot.webp'
 import reactNativeScreenshot from '../assets/react.svg'
+import carbonCutSearch from '../assets/carbon-cut-search.webp'
 import { MobileProjectsGrid } from '../components/MobileProjectsGrid'
 import { DesktopProjectsCarousel } from '../components/DesktopProjectsCarousel'
 
@@ -12,6 +13,13 @@ export function ProjectsSection() {
       description: "... A geniunely free sudoku app (sans ads) with a focus on accessibility and user experience.",
       tech: ["React-Native", "Expo", "XCode"],
       image: reactNativeScreenshot,
+    },
+          {
+      title: "Carbon Cut Search",
+      description: "A lightweight chrome extension that automatically prevents AI-generated summaries on Google Search, reducing carbon emissions from energy-intensive AI processing. Works silently in the background - no setup needed.",
+      tech: ["Chrome Webstore","CSS", "TypeScript", "JavaScript", "HTML"],
+      image: carbonCutSearch,
+      link: "https://chromewebstore.google.com/detail/carbon-cut-search/pphchnicnhdhalpikgjefbnkgachanlj"
     },
     {
       title: "Email templates tracker",
