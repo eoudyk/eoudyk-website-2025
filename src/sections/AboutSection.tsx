@@ -16,7 +16,7 @@ export function AboutSection() {
             Tech: TypeScript, React, React Native, Python, GraphQL, AWS (Lambda, DynamoDB, EventBridge), RapidAPI
            </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-            Location: Remote from NYC, open to Toronto or other tech hubs 
+            Location: Remote from Toronto, open to other tech hubs 
             </p>
             <div className="flex gap-4 pt-4">
               <a href="https://github.com/eoudyk" target="_blank" rel="noopener noreferrer" 
